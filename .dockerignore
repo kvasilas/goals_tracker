@@ -1,0 +1,7 @@
+*
+!requirements.txt
+!goals.json
+!src
+**/__pycache__
+**/test_*.py
+**/CLAUDE.md

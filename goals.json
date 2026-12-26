@@ -1,0 +1,14 @@
+{
+  "goals": [
+    {
+      "id": "pushups",
+      "name": "Push-ups",
+      "unit": "push-ups",
+      "target": 36500,
+      "year": 2027,
+      "color": "#e76624",
+      "quick_add": [10, 25, 50],
+      "decimals": 0
+    }
+  ]
+}

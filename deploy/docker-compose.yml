@@ -1,0 +1,14 @@
+services:
+  goals-tracker:
+    image: goals-tracker:latest
+    pull_policy: never
+    container_name: goals-tracker
+    restart: unless-stopped
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    ports:
+      - "3650:3650"
+    environment:
+      TZ: America/New_York
+    volumes:
+      - ./data:/data
+      - ./goals.json:/app/goals.json:ro

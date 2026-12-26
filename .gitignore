@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# goals_tracker
+/data/
+CLAUDE.local.md
+.DS_Store
+
+# Local copies made when scp is run without the trailing colon
+*@*/
